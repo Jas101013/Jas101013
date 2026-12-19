@@ -12,7 +12,6 @@ Hi! I'm just a 13-year-old boy in Belgium who goes to high school and vibe codes
 &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/Jas101013/Jas101013/blob/main/Not%20available%20yet%2C%20Sorry.md"><img width="32%" alt="essentials" src="https://github.com/user-attachments/assets/365e9d5d-6410-4ea2-b798-26c436ae9981" /></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/Jas101013/DeLijnWidget"><img width="32%" alt="Overcast" src="https://github.com/user-attachments/assets/32aac4e3-4cd7-4445-9c7c-965fc946deba" /></a>
+<a href="https://github.com/Jas101013/DeLijnWidget"><img width="32%" alt="De Lijn Wiget" src="https://github.com/user-attachments/assets/7c47d86b-334e-4dbd-be7a-a0e6d95fb5e8" /></a>
 &nbsp;&nbsp;&nbsp;
 </p>
-
